@@ -1,0 +1,24 @@
+.gameBoard {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 200px;
+  height: 300px;
+  border: solid 1px brown;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+.card img {
+  max-width: 200px;
+  max-height: 270px;
+}
+
+card label {
+  justify-self: end;
+}
