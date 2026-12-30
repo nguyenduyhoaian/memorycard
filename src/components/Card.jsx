@@ -27,10 +27,8 @@ export default function Card({ checkedIds, cb, cbClick }) {
   const [card, setCard] = useState(null)
 
   useEffect(() => {
-
     let hasCard = false
     async function loadCard() {
-
       while (!hasCard) {
         const newid = Math.floor(Math.random() * MAX_CARD_ID) + 1
         if (checkedIds.includes(newid)) continue
@@ -58,7 +56,7 @@ export default function Card({ checkedIds, cb, cbClick }) {
   }
 
   return (
-    <div className="card" id={card.id} onClick={()=> cbClick(card.id)}>
+    <div className="card" id={card.id} onClick={() => cbClick(card.id)}>
       <img src={card.imgURL} alt={`Pokémon ${card.name}`} />
       <label>{card.name}</label>
     </div>
